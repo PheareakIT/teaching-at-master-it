@@ -1,13 +1,17 @@
 import React from 'react'
-import { Outlet } from 'react-router'
 import Header from '../components/Header'
+import { Outlet } from 'react-router'
 
 function RootLayout() {
   return (
     <>
-        <Header/>
+        <div>
+            
+            <Header/>
 
-        <Outlet/>
+            <Outlet/>
+
+        </div>
     </>
   )
 }

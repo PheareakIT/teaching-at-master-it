@@ -1,31 +1,34 @@
 import React from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router'
 import Home from './pages/Home'
-import Class from './pages/Class'
-import Lesson from './pages/Lesson'
 import About from './pages/About'
+import  Contact from './pages/Contact'
+import Content from './pages/Content'
 import RootLayout from './templates/RootLayout'
-import AuthLayout from './templates/AuthLayout'
+import Course from './pages/Course'
+import Admin from './pages/Admin'
 
 function App() {
-  return (
-    <div>
-      <BrowserRouter>
-        <Routes>
-          {/* redirect root to auth */}
-          <Route path="/" element={<AuthLayout />} />
-          {/* <Route path="/auth" element={<AuthLayout/>}></Route> */}
-          <Route path="/" element={<RootLayout />}>
-            <Route path="/home" element={<Home />}></Route>
-            <Route path="/class" element={<Class />}></Route>
-            <Route path="/lesson" element={<Lesson />}></Route>
-            <Route path="/about" element={<About />}></Route>
+  return ( 
+   <>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<RootLayout/>}>
 
-          </Route>
-        </Routes>
-      </BrowserRouter>
+          <Route path="/" element={<Home/>}></Route>
+          <Route path="/content" element={<Content/>}></Route>
+          <Route path="/course" element={<Course/>}></Route>
+          <Route path="/contact" element={<Contact/>}></Route>
+          <Route path="/about" element={<About/>}></Route>
+          <Route path="/admin" element={<Admin/>}></Route>
 
-    </div>
+
+        </Route>
+      </Routes>
+    </BrowserRouter>
+   
+   </>
+
   )
 }
 

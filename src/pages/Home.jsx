@@ -3,6 +3,7 @@ import React, { useEffect, useState, useRef } from 'react';
 import { ChevronRight, Terminal, Layers, Globe2 } from 'lucide-react';
 
 function Home() {
+
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
   const [scrollY, setScrollY] = useState(0);
   const [rotation, setRotation] = useState({ x: -20, y: -45 }); // Starts at a nice viewing angle
@@ -98,6 +99,7 @@ function Home() {
   }));
 
   return (
+    
     <div 
       className="min-h-screen bg-slate-950 text-slate-200 overflow-hidden font-sans selection:bg-cyan-500/30" 
       onMouseMove={handleGlobalMouseMove}
@@ -152,7 +154,7 @@ function Home() {
         </div>
 
         {/* 3D Cube Container */}
-        <div className="flex-1 flex justify-center items-center perspective-1200 h-[500px] w-full mt-10 lg:mt-0">
+        <div className="flex-1 flex justify-center items-center perspective-1200 h-125 w-full mt-10 lg:mt-0">
           <div 
             className="relative w-64 h-64 transform-style-3d cursor-grab active:cursor-grabbing"
             style={{

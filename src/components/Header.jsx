@@ -108,7 +108,7 @@ function Header() {
       {/* Mobile Navigation Dropdown */}
       <div 
         className={`lg:hidden bg-slate-900 border-t border-slate-800 shadow-xl overflow-hidden transition-all duration-300 ease-in-out ${
-          isMobileMenuOpen ? 'max-h-[400px] opacity-100' : 'max-h-0 opacity-0'
+          isMobileMenuOpen ? 'max-h-100 opacity-100' : 'max-h-0 opacity-0'
         }`}
       >
         <ul className="flex flex-col py-2">

@@ -26,7 +26,7 @@ function Login() {
         {/* Image side */}
         <div className="hidden lg:flex w-1/2 bg-slate-800 flex-col justify-end relative overflow-hidden p-12 pb-16">
             <div className="absolute inset-0 bg-slate-900/20 mix-blend-multiply z-10"></div>
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent z-10"></div>
+            <div className="absolute inset-0 bg-linear-to-t from-slate-900/90 via-slate-900/40 to-transparent z-10"></div>
             <img src="3.png" alt="Login Background" className="object-cover w-full h-full absolute inset-0" />
             <div className="relative z-20 text-center p-8 backdrop-blur-md bg-slate-900/40 rounded-2xl border border-slate-700/50 shadow-2xl w-full max-w-lg mx-auto">
                 <h2 className="text-3xl font-bold text-white mb-3">Welcome to <span className="text-cyan-400">Pheareak</span>Dev</h2>

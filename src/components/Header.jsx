@@ -41,7 +41,7 @@ function Header() {
                 </button>
                 {/* Dropdown Menu */}
                 <div className="absolute top-full left-0 w-56 bg-slate-800 text-slate-200 shadow-xl rounded-b-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0 border border-slate-700 border-t-0">
-                  <div className="h-[2px] w-full bg-cyan-400 absolute top-0 left-0"></div>
+                  <div className="h-0.5 w-full bg-cyan-400 absolute top-0 left-0"></div>
                   <ul className="py-2">
                     <li>
                       <NavLink to="/content" className="block px-5 py-2.5 text-sm font-medium hover:bg-slate-700 hover:text-cyan-400 transition-colors">
